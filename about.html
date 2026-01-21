@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Font Awesome ve CSS dosyaları -->
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css" />
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    
+    <title>Giyim Mağazası</title>
+</head>
+
+<body>
+    <!-- Header / Menü -->
+    <header id="header">
+        <a href="#"><img src="img\logo.png" class="logo" alt="logo"></a>
+        
+        <div>
+            <ul id="navbar">
+                <li><a href="index.html">Anasayfa</a></li>
+                <li><a href="shop.html">Alışveriş</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="about.html" class="active">Hakkımızda</a></li>
+                <li><a href="contact.html">İletişim</a></li>
+                <li id="lg-bag"><a href="cart.html"><i class="fa fa-shopping-cart"></i></a></li>
+
+                <a href="#" id="close"><i class="fa fa-times"></i></a>
+            </ul>
+        </div>
+
+        <!-- Mobil Menü ve Sepet -->
+        <div id="mobile">
+            <i class="fa fa-shopping-cart"></i>
+            <i id="bar" class="fa fa-outdent"></i>
+        </div>
+    </header>
+
+    <!-- Sayfa Başlığı / Banner -->
+    <section id="page-header" class="about-header">
+        <h2>#biziTanı</h2>
+        <p>Moda ve şıklığı bir araya getiren mağazamız, her zevke hitap eden koleksiyonlarıyla sizleri bekliyor.</p>
+    </section>
+
+    <!-- Hakkımızda Bölümü -->
+    <section id="about-head" class="section-p1">
+        <img src="img/about1.jpeg" alt="about1">
+        <div>
+            <h2>Biz Kimiz?</h2>
+            <p>
+                Biz, modayı, kaliteyi ve şıklığı herkes için erişilebilir kılmayı amaçlayan bir giyim mağazasıyız. 
+                Her biri özenle seçilmiş koleksiyonlarımızda, farklı tarz ve zevklere hitap eden ürünler bulabilirsiniz.
+                <!-- Daha fazla açıklama metni -->
+            </p>
+
+            <abbr title="">Tarzınızı ortaya çıkaracak şık ve kaliteli parçalarla alışverişi yeniden keşfedin. Siz de kendi stilinizi yaratmaya hazır mısınız?</abbr>
+
+            <br><br>
+            <!-- Marquee ile kayan mesaj -->
+            <marquee class="marquee" loop="-1" scrollamount="5">
+                Modayı ve konforu bir araya getirerek her günü özel kılıyoruz. 
+                Koleksiyonlarımızla stilinizi özgürce ifade etmenin keyfini yaşayın.
+            </marquee>
+        </div>
+    </section>
+
+    <!-- App Tanıtım Bölümü -->
+    <section id="about-app" class="section-p1">
+        <h1>App'imizi <a href="#">İndirin</a></h1>
+        <div class="video">
+            <video autoplay muted loop class="video" src="img/3.mp4"></video>
+        </div>
+    </section>
+
+    <!-- Özellikler / Feature Bölümü -->
+    <section id="feature" class="section-p1">
+        <div class="fe-box">
+            <img src="img/f1.png" alt="free-shipping">
+            <h6>Ücretsiz Kargo</h6>
+        </div>
+        <div class="fe-box">
+            <img src="img/f2.png" alt="online-order">
+            <h6>Online Sipariş</h6>
+        </div>
+        <div class="fe-box">
+            <img src="img/f3.png" alt="save-money">
+            <h6>Para Tasarrufu</h6>
+        </div>
+        <div class="fe-box">
+            <img src="img/f4.png" alt="promotions">
+            <h6>Promosyonlar</h6>
+        </div>
+        <div class="fe-box">
+            <img src="img/f5.png" alt="happy-sell">
+            <h6>Kapıda Ödeme</h6>
+        </div>
+        <div class="fe-box">
+            <img src="img/f6.png" alt="Support">
+            <h6>7/24 Destek</h6>
+        </div>
+    </section>
+
+    <!-- Newsletter / Abonelik -->
+    <section id="newsletter" class="section-p1 section-m1">
+        <div class="newsText">
+            <h4>Haber Bültenimize Kaydolun.</h4>
+            <p>En son mağazamız ve özel tekliflerimiz hakkında <span>e-posta güncellemeleri alın.</span></p>
+        </div>
+        <div id="form">
+            <input type="text" placeholder="Email">
+            <button class="normal">Üye Ol</button>
+        </div>
+    </section>
+
+    <!-- Footer / Alt Bilgi -->
+    <footer class="section-p1">
+        <!-- İletişim Bilgileri -->
+        <div class="col">
+            <img class="logo" src="img/logo.png" alt="logo">
+            <h4>İletişim</h4>
+            <p><strong>Adres: </strong>Büyükdere Caddesi, 32. Sokak, No: 62, Beşiktaş/İstanbul</p>
+            <p><strong>Telefon: </strong>+90 555 555 55 55 /(+90)25963147 </p>
+            <p><strong>Saatler: </strong>10:00 - 18:00, Pzt - Cmt</p>
+
+            <!-- Sosyal Medya -->
+            <div class="follow">
+                <h4>Bizi Takip Et</h4>
+                <div class="icon">
+                    <i class="fab fa-facebook-f"></i>
+                    <i class="fab fa-twitter"></i>
+                    <i class="fab fa-instagram"></i>
+                    <i class="fab fa-pinterest-p"></i>
+                    <i class="fab fa-youtube"></i>
+                </div>
+            </div>
+        </div>
+
+        <!-- Hakkında Bölümü -->
+        <div class="col">
+            <h4>Hakkında</h4>
+            <a href="#">Hakkımızda</a>
+            <a href="#">Teslimat Bilgileri</a>
+            <a href="#">Gizlilik Politikası</a>
+            <a href="#">Şartlar ve Koşullar</a>
+            <a href="#">Bize Ulaşın</a>
+        </div>
+
+        <!-- Hesap Bölümü -->
+        <div class="col">
+            <h4>Hesabım</h4>
+            <a href="#">Giriş Yap</a>
+            <a href="#">Sepeti Görüntüle</a>
+            <a href="#">İstek Listem</a>
+            <a href="#">Siparişimi Takip Et</a>
+            <a href="#">Yardım</a>
+        </div>
+
+        <!-- App İndirme ve Ödeme Bilgisi -->
+        <div class="col install">
+            <h4>App'i İndir</h4>
+            <p>App Store ya da Google Play</p>
+            <div class="row">
+                <img src="img/app.jpg" alt="app">
+                <img src="img/play.jpg" alt="play">
+            </div>
+            <p>Güvenli Ödeme</p>
+            <img src="img/pay.png" alt="pay">
+        </div>
+
+        <!-- Telif Hakkı -->
+        <div class="copyright">
+            <p>Eslem Berra Özel tarafından 2025 Oluşturulmuştur.</p>
+        </div>
+
+    </footer>
+
+  
+
+    
+</body>
+
+</html>

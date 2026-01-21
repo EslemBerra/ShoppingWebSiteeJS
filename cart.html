@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <title>Sepet | Giyim Mağazası</title>
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+    <header id="header">
+        <a href="index.html"><img src="img/logo.png" class="logo" alt="logo"></a>
+
+        <div>
+            <ul id="navbar">
+                <li><a href="index.html">Anasayfa</a></li>
+                <li><a href="shop.html">Alışveriş</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="about.html">Hakkımızda</a></li>
+                <li><a href="contact.html">İletişim</a></li>
+
+                <li id="lg-bag">
+                    <a class="active" href="cart.html">
+                        <i class="fa fa-shopping-cart"></i>
+                        <span id="cart-count">0</span>
+                    </a>
+                </li>
+
+                <a href="#" id="close"><i class="fa fa-times"></i></a>
+            </ul>
+        </div>
+
+        <div id="mobile">
+            <a href="cart.html"><i class="fa fa-shopping-cart"></i></a>
+            <i id="bar" class="fa fa-outdent"></i>
+        </div>
+    </header>
+
+    <!-- ================= PAGE HEADER ================= -->
+    <section id="page-header" class="about-header">
+        <h2>#kart</h2>
+        <p>Sepetinizdeki ürünleri gözden geçirerek alışverişinizi güvenle tamamlayın</p>
+    </section>
+
+    <!-- ================= CART TABLE ================= -->
+    <section id="cart-section" class="section-p1">
+        <table width="100%">
+            <thead>
+                <tr>
+                    <td>Kaldır</td>
+                    <td>Resim</td>
+                    <td>Ürün</td>
+                    <td>Fiyat</td>
+                    <td>Miktar</td>
+                    <td>Ara Toplam</td>
+                </tr>
+            </thead>
+
+            <tbody id="cart-items">
+                <!-- ÜRÜNLER JAVASCRIPT İLE YÜKLENECEK -->
+            </tbody>
+        </table>
+    </section>
+
+    <!-- ================= CART TOTAL ================= -->
+    <section id="cart-add" class="section-p1">
+
+        <!-- Kupon -->
+        <div id="cupon">
+            <h3>Kuponu Uygula</h3>
+            <div>
+                <input type="text" placeholder="Kuponu Girin">
+                <button class="normal">Uygula</button>
+            </div>
+        </div>
+
+        <!-- Toplam -->
+        <div id="subtotal">
+            <h3>Sepet Tutarı</h3>
+            <table>
+                <tr>
+                    <td>Sepet Ara Toplamı</td>
+                    <td id="cart-subtotal">₺0</td>
+                </tr>
+                <tr>
+                    <td>Kargo</td>
+                    <td>Bedava</td>
+                </tr>
+                <tr>
+                    <td><strong>Total</strong></td>
+                    <td><strong id="cart-total">₺0</strong></td>
+                </tr>
+            </table>
+            <button class="normal">Ödeme adımına geç</button>
+        </div>
+
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="section-p1">
+        <div class="col">
+            <img class="logo" src="img/logo.png" alt="logo">
+            <h4>İletişim</h4>
+            <p><strong>Adres:</strong> Beşiktaş / İstanbul</p>
+            <p><strong>Telefon:</strong> +90 555 555 55 55</p>
+            <p><strong>Saatler:</strong> 10:00 - 18:00</p>
+        </div>
+
+        <div class="copyright">
+            <p>© 2025 Eslem Berra Özel</p>
+        </div>
+    </footer>
+
+    <!-- ================= SCRIPTS ================= -->
+    <script src="products.js"></script>
+    <script src="script.js"></script>
+
+    <script>
+        function renderCartPage() {
+            const cart = JSON.parse(localStorage.getItem("cart")) || [];
+            const tbody = document.getElementById("cart-items");
+
+            let subtotal = 0;
+            tbody.innerHTML = "";
+
+            cart.forEach(item => {
+                const rowTotal = item.price * item.quantity;
+                subtotal += rowTotal;
+
+                tbody.innerHTML += `
+                    <tr>
+                        <td>
+                            <a href="#" onclick="removeItem(${item.id})">
+                                <i class="far fa-times-circle"></i>
+                            </a>
+                        </td>
+                        <td><img src="${item.image}" alt=""></td>
+                        <td>${item.name}</td>
+                        <td>₺${item.price}</td>
+                        <td>
+                            <input type="number"
+                                   value="${item.quantity}"
+                                   min="1"
+                                   onchange="updateQty(${item.id}, this.value)">
+                        </td>
+                        <td>₺${rowTotal.toFixed(2)}</td>
+                    </tr>
+                `;
+            });
+
+            document.getElementById("cart-subtotal").innerText = "₺" + subtotal.toFixed(2);
+            document.getElementById("cart-total").innerText = "₺" + subtotal.toFixed(2);
+
+            updateCartCount();
+        }
+
+        function updateQty(id, qty) {
+            let cart = JSON.parse(localStorage.getItem("cart")) || [];
+            const item = cart.find(i => i.id === id);
+            if (item) item.quantity = parseInt(qty);
+            localStorage.setItem("cart", JSON.stringify(cart));
+            renderCartPage();
+        }
+
+        document.addEventListener("DOMContentLoaded", renderCartPage);
+    </script>
+
+</body>
+</html>

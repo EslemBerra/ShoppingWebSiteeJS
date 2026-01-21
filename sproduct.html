@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ürün Detayı | Giyim Mağazası</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css">
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+<header id="header">
+    <a href="index.html"><img src="img/logo.png" class="logo" alt="logo"></a>
+
+    <ul id="navbar">
+        <li><a href="index.html">Anasayfa</a></li>
+        <li><a href="shop.html" class="active">Alışveriş</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="about.html">Hakkımızda</a></li>
+        <li><a href="contact.html">İletişim</a></li>
+        <li id="lg-bag">
+            <a href="cart.html">
+                <i class="fa fa-shopping-cart"></i>
+                <span id="cart-count">0</span>
+            </a>
+        </li>
+    </ul>
+</header>
+
+<!-- ================= PRODUCT DETAILS ================= -->
+<section id="prodetails" class="section-p1">
+
+    <!-- ÜRÜN GÖRSELLERİ -->
+    <div class="single-pro-image">
+        <img src="img/products/f1.jpg" width="100%" id="mainImg">
+
+        <div class="small-img-group">
+            <img src="img/products/f1.jpg" class="small-image">
+            <img src="img/products/f2.jpg" class="small-image">
+            <img src="img/products/f3.jpg" class="small-image">
+            <img src="img/products/f4.jpg" class="small-image">
+        </div>
+    </div>
+
+    <!-- ÜRÜN BİLGİLERİ -->
+    <div class="single-pro-details">
+        <h6>Anasayfa / Ceket</h6>
+        <h4 id="product-name">İnce Çizgili Dokulu Blazer</h4>
+        <h2 id="product-price">618.19 ₺</h2>
+
+        <!-- BEDEN SEÇİMİ (ZORUNLU) -->
+        <select id="size-select">
+            <option value="">Beden Seç</option>
+            <option value="S">S</option>
+            <option value="M">M</option>
+            <option value="L">L</option>
+            <option value="XL">XL</option>
+            <option value="XXL">XXL</option>
+        </select>
+
+        <!-- ADET -->
+        <input type="number" id="qty" value="1" min="1">
+
+        <!-- SEPETE EKLE -->
+        <button class="normal" id="add-to-cart-btn">
+            Sepete Ekle
+        </button>
+
+        <h4>Ürün Detayları</h4>
+        <span>
+            %42 yün iplikten üretilmiş blazer.
+            Çentikli yaka, uzun kollu,
+            önden kruvaze düğmeli kapama.
+        </span>
+    </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="section-p1">
+    <div class="copyright">
+        <p>© 2025 Eslem Berra Özel</p>
+    </div>
+</footer>
+
+<!-- ================= SCRIPT ================= -->
+<script src="script.js"></script>
+
+<script>
+/* =============================
+   ÜRÜN BİLGİSİ (JS NESNESİ)
+============================= */
+const product = {
+    id: 1,
+    name: "İnce Çizgili Dokulu Blazer",
+    price: 618.19,
+    image: "img/products/f1.jpg"
+};
+
+/* =============================
+   SEPETE EKLE (BEDEN ZORUNLU)
+============================= */
+document.getElementById("add-to-cart-btn").addEventListener("click", () => {
+    const size = document.getElementById("size-select").value;
+    const qty = parseInt(document.getElementById("qty").value);
+
+    addProductToCart(product, size, qty);
+});
+
+/* =============================
+   GÖRSEL DEĞİŞTİRME
+============================= */
+const mainImg = document.getElementById("mainImg");
+document.querySelectorAll(".small-image").forEach(img => {
+    img.addEventListener("click", () => {
+        mainImg.src = img.src;
+    });
+});
+</script>
+
+</body>
+</html>

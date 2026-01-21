@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- ICONS -->
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <title>Giyim Mağazası</title>
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+    <header id="header">
+        <a href="index.html"><img src="img/logo.png" class="logo" alt="logo"></a>
+
+        <div>
+            <ul id="navbar">
+                <li><a href="index.html">Anasayfa</a></li>
+                <li><a class="active" href="shop.html">Alışveriş</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="about.html">Hakkımızda</a></li>
+                <li><a href="contact.html">İletişim</a></li>
+
+                <li id="lg-bag">
+                    <a href="cart.html">
+                        <i class="fa fa-shopping-cart"></i>
+                        <span id="cart-count">0</span>
+                    </a>
+                </li>
+
+                <a href="#" id="close"><i class="fa fa-times"></i></a>
+            </ul>
+        </div>
+
+        <div id="mobile">
+            <a href="cart.html"><i class="fa fa-shopping-cart"></i></a>
+            <i id="bar" class="fa fa-outdent"></i>
+        </div>
+    </header>
+
+    <!-- ================= PAGE HEADER ================= -->
+    <section id="page-header">
+        <h2>#alışverişzamanı</h2>
+        <p>%70'e varan indirimleri kaçırmayın</p>
+    </section>
+
+    <!-- ================= PRODUCTS ================= -->
+    <section id="product1" class="section-p1">
+        <div class="pro-container" id="product-list">
+            <!-- Ürünler JS ile eklenecek -->
+        </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="section-p1">
+        <div class="col">
+            <img class="logo" src="img/logo.png" alt="logo">
+            <h4>İletişim</h4>
+            <p><strong>Adres:</strong> Beşiktaş / İstanbul</p>
+            <p><strong>Telefon:</strong> +90 555 555 55 55</p>
+        </div>
+
+        <div class="copyright">
+            <p>© 2025 Eslem Berra Özel</p>
+        </div>
+    </footer>
+
+    <!-- ================= SCRIPTS ================= -->
+    <script src="products.js"></script>
+    <script src="script.js"></script>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+
+            const productList = document.getElementById("product-list");
+
+            if (!productList || typeof products === "undefined") {
+                console.error("Ürünler yüklenemedi");
+                return;
+            }
+
+            products.forEach(product => {
+                productList.innerHTML += `
+                    <div class="pro" onclick="goProduct(${product.id})">
+                        <img src="${product.image}" alt="${product.name}">
+                        <div class="des">
+                            <span>${product.brand}</span>
+                            <h5>${product.name}</h5>
+                            <div class="star">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <h4>₺${product.price}</h4>
+                        </div>
+                        <a href="#">
+                            <i class="fa fa-shopping-cart cart"
+                               onclick="addToCart(${product.id}); event.stopPropagation();">
+                            </i>
+                        </a>
+                    </div>
+                `;
+            });
+
+            updateCartCount();
+        });
+
+        function goProduct(id) {
+            localStorage.setItem("selectedProduct", id);
+            window.location.href = "sproduct.html";
+        }
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css" />
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    
+    <title>İletişim | Giyim Mağazası</title>
+
+    <style>
+        .error-text {
+            color: #ff4757;
+            font-size: 12px;
+            margin-bottom: 10px;
+            display: block;
+        }
+        
+        input.error, textarea.error {
+            border: 1px solid #ff4757 !important;
+        }
+
+        #form-message {
+            margin-top: 10px;
+            font-weight: bold;
+            display: none;
+        }
+    </style>
+</head>
+
+<body>
+    <header id="header">
+        <a href="#"><img src="img/logo.png" class="logo" alt="logo"></a>
+
+        <div>
+            <ul id="navbar">
+                <li><a href="index.html">Anasayfa</a></li>
+                <li><a href="shop.html">Alışveriş</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="about.html">Hakkımızda</a></li>
+                <li><a href="contact.html" class="active">İletişim</a></li>
+                <li id="lg-bag"><a href="cart.html"><i class="fa fa-shopping-cart"></i></a></li>
+                <a href="#" id="close"><i class="fa fa-times"></i></a>
+            </ul>
+        </div>
+
+        <div id="mobile">
+            <a href="cart.html"><i class="fa fa-shopping-cart"></i></a>
+            <i id="bar" class="fa fa-outdent"></i>
+        </div>
+    </header>
+
+    <section id="page-header" class="about-header">
+        <h2>#hemenkonuşalım</h2>
+        <p>Her türlü soru ve öneriniz için bizimle iletişime geçebilirsiniz.</p>
+    </section>
+
+    <section id="contact-details" class="section-p1">
+        <div class="details">
+            <span>İLETİŞİME GEÇİN</span>
+            <h2>Her türlü soru, görüş ve öneriniz için bizimle iletişime geçebilirsiniz. Size nasıl yardımcı olabiliriz?</h2>
+
+            <h3>Merkez Ofis</h3>
+            <div>
+                <li>
+                    <i class="fa fa-map"></i>
+                    <p>56 Barbaros Bulvarı, Beşiktaş, 34349 İstanbul</p>
+                </li>
+                <li>
+                    <i class="fa fa-envelope"></i>
+                    <p>iletisim@cara.com</p>
+                </li>
+                <li>
+                    <i class="fa fa-phone"></i>
+                    <p>(+90) 555 55 55</p>
+                </li>
+                <li>
+                    <i class="fa fa-clock"></i>
+                    <p>Pazartesi - Cumartesi: 9.00 - 16.00</p>
+                </li>
+            </div>
+        </div>
+
+        <div class="map">
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3008.9633698339308!2d29.0066!3d41.0483!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14cab7a249755555%3A0x123456789!2sBe%C5%9Fikta%C5%9F!5e0!3m2!1str!2str!4v1612345678901"
+                width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+    </section>
+
+    <section id="form-details">
+        <form id="contactForm" novalidate>
+            <span>MESAJ BIRAKIN</span>
+            <h2>Sizden haber almaktan mutluluk duyarız</h2>
+            
+            <input type="text" id="name" placeholder="İsim">
+            <small id="nameError" class="error-text"></small>
+
+            <input type="email" id="email" placeholder="Email">
+            <small id="emailError" class="error-text"></small>
+
+            <input type="text" id="subject" placeholder="Konu">
+            <small id="subjectError" class="error-text"></small>
+
+            <textarea id="message" cols="30" rows="10" placeholder="Mesajınız"></textarea>
+            <small id="messageError" class="error-text"></small>
+
+            <button class="normal" type="submit">Gönder</button>
+            
+            <p id="form-message"></p>
+        </form>
+
+        <div class="people">
+            <div>
+                <img src="img/people1.jpeg" alt="person">
+                <p><span>Merve Kabataş</span>Kıdemli Pazarlama Yöneticisi <br>+90 789 000 77 88 <br> Email: iletisim@mervekabatas.cara.com</p>
+            </div>
+            <div>
+                <img src="img/people2.jpeg" alt="person">
+                <p><span>Ali Öztürk</span>Moda Direktörü <br>+90 136 258 22 79 <br> Email: iletisim@aliozturk.cara.com</p>
+            </div>
+            <div>
+                <img src="img/people3.png" alt="person">
+                <p><span>Yasemin Lale</span>İnsan Kaynakları Uzmanı <br>+90 259 455 36 75 <br> Email: iletisim@yaseminlale.cara.com</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="newsletter" class="section-p1 section-m1">
+        <div class="newsText">
+            <h4>Haber Bültenimize Kaydolun.</h4>
+            <p>En son mağazamız ve özel tekliflerimiz hakkında <span>e-posta güncellemeleri alın.</span></p>
+        </div>
+        <div id="form">
+            <input type="text" placeholder="Email">
+            <button class="normal">Üye Ol</button>
+        </div>
+    </section>
+
+    <footer class="section-p1">
+        <div class="col">
+            <img class="logo" src="img/logo.png" alt="logo">
+            <h4>İletişim</h4>
+            <p><strong>Adres: </strong>Büyükdere Caddesi, 32. Sokak, No: 62, Beşiktaş/İstanbul</p>
+            <p><strong>Telefon: </strong>+90 555 555 55 55 / (+90)25963147 </p>
+            <p><strong>Saatler: </strong>10:00 - 18:00, Pzt - Cmt</p>
+            <div class="follow">
+                <h4>Bizi Takip Et</h4>
+                <div class="icon">
+                    <i class="fab fa-facebook-f"></i>
+                    <i class="fab fa-twitter"></i>
+                    <i class="fab fa-instagram"></i>
+                    <i class="fab fa-pinterest-p"></i>
+                    <i class="fab fa-youtube"></i>
+                </div>
+            </div>
+        </div>
+
+        <div class="col">
+            <h4>Hakkında</h4>
+            <a href="#">Hakkımızda</a>
+            <a href="#">Teslimat Bilgileri</a>
+            <a href="#">Gizlilik Politikası</a>
+            <a href="#">Şartlar ve Koşullar</a>
+            <a href="#">Bize Ulaşın</a>
+        </div>
+
+        <div class="col">
+            <h4>Hesabım</h4>
+            <a href="#">Giriş Yap</a>
+            <a href="#">Sepeti Görüntüle</a>
+            <a href="#">İstek Listem</a>
+            <a href="#">Siparişimi Takip Et</a>
+            <a href="#">Yardım</a>
+        </div>
+
+        <div class="col install">
+            <h4>App'i İndir</h4>
+            <p>App Store ya da Google Play</p>
+            <div class="row">
+                <img src="img/app.jpg" alt="app">
+                <img src="img/play.jpg" alt="play">
+            </div>
+            <p>Güvenli Ödeme</p>
+            <img src="img/pay.png" alt="pay">
+        </div>
+
+        <div class="copyright">
+            <p>Eslem Berra Özel tarafından 2025 Oluşturulmuştur.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Mobil Menü Açma/Kapama (Eski koddaki logic korunarak)
+        const bar = document.getElementById('bar');
+        const close = document.getElementById('close');
+        const nav = document.getElementById('navbar');
+
+        if (bar) {
+            bar.addEventListener('click', () => {
+                nav.classList.add('active');
+            })
+        }
+
+        if (close) {
+            close.addEventListener('click', () => {
+                nav.classList.remove('active');
+            })
+        }
+
+        // İletişim Formu Doğrulama (YENİ EKLENEN KISIM)
+        document.getElementById("contactForm").addEventListener("submit", function (e) {
+            e.preventDefault(); // Sayfanın yenilenmesini engelle
+
+            // Elemanları seç
+            const name = document.getElementById("name");
+            const email = document.getElementById("email");
+            const subject = document.getElementById("subject");
+            const message = document.getElementById("message");
+            const info = document.getElementById("form-message");
+
+            // Hata mesaj kutularını seç
+            const nameError = document.getElementById("nameError");
+            const emailError = document.getElementById("emailError");
+            const subjectError = document.getElementById("subjectError");
+            const messageError = document.getElementById("messageError");
+
+            // Önceki hata mesajlarını ve stilleri temizle
+            document.querySelectorAll('.error-text').forEach(el => el.innerText = "");
+            document.querySelectorAll('input, textarea').forEach(el => el.classList.remove('error'));
+            info.style.display = "none";
+            
+            let isValid = true;
+
+            // 1. İsim Kontrolü
+            if (name.value.trim() === "") {
+                nameError.innerText = "Lütfen isminizi giriniz.";
+                name.classList.add('error');
+                isValid = false;
+            }
+
+            // 2. Email Kontrolü (Boşluk ve @ işareti kontrolü)
+            if (email.value.trim() === "") {
+                emailError.innerText = "Email adresi boş bırakılamaz.";
+                email.classList.add('error');
+                isValid = false;
+            } else if (!email.value.includes('@') || !email.value.includes('.')) {
+                emailError.innerText = "Geçerli bir email adresi giriniz.";
+                email.classList.add('error');
+                isValid = false;
+            }
+
+            // 3. Konu Kontrolü
+            if (subject.value.trim() === "") {
+                subjectError.innerText = "Lütfen bir konu başlığı giriniz.";
+                subject.classList.add('error');
+                isValid = false;
+            }
+
+            // 4. Mesaj Kontrolü
+            if (message.value.trim() === "") {
+                messageError.innerText = "Mesaj alanı boş bırakılamaz.";
+                message.classList.add('error');
+                isValid = false;
+            }
+
+            // Sonuç
+            if (isValid) {
+                // Başarılı
+                info.style.display = "block";
+                info.style.color = "green";
+                info.innerText = `Teşekkürler ${name.value}, mesajınız başarıyla gönderildi!`;
+                
+                // Formu temizle
+                this.reset();
+
+                // 3 saniye sonra başarı mesajını gizle
+                setTimeout(() => {
+                    info.style.display = "none";
+                }, 3000);
+            } else {
+                // Genel hata mesajı (Opsiyonel, kullanıcı zaten kırmızıları görüyor)
+                 info.style.display = "block";
+                 info.style.color = "red";
+                 info.innerText = "Lütfen işaretli alanları kontrol ediniz.";
+            }
+        });
+    </script>
+
+</body>
+</html>

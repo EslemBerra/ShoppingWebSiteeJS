@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+     <!-- Sayfa karakter seti ve responsive tasarım için meta etiketleri -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Font Awesome ikonları için stil dosyaları -->
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css" />
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <title>Giyim Mağazası</title>
+</head>
+
+<body>
+    <!-- Header alanı: Logo ve navigasyon menüsü -->
+    <header id="header">
+        <a href="#"><img src="img/logo.png" class="logo" alt="logo"></a>
+
+        <div>
+            <ul id="navbar">
+                <!-- Menü bağlantıları -->
+                <li><a href="index.html" class="active">Anasayfa</a></li>
+                <li><a href="shop.html">Alışveriş</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="about.html">Hakkımızda</a></li>
+                <li><a href="contact.html">İletişim</a></li>
+                <li id="lg-bag"><a href="cart.html"><i class="fa fa-shopping-cart"></i></a></li>
+                <!-- Menü kapatma ikonu -->
+                <a href="#" id="close"><i class="fa fa-times"></i></a>
+            </ul>
+        </div>
+        <!-- Mobil görünüm için ikonlar -->
+        <div id="mobile">
+            <i class="fa fa-shopping-cart"></i>
+            <i id="bar" class="fa fa-outdent"></i>
+        </div>
+    </header>
+    <!-- Hero bölümü: Ana banner ve tanıtım -->
+    <section id="hero">
+        <h4>Eski ürün karşılığı teklif</h4>
+        <h2>Süper değerli fırsatlar</h2>
+        <h1>Tüm ürünlerde</h1>
+        <p>Kuponlarla daha fazla tasarruf edin ve %70'e varan indirimlerden yararlanın</p>
+        <a href="shop.html">
+            <button>Alışveriş Yapın</button>
+        </a>
+
+    </section>
+
+    <!-- Feature bölümü: Mağaza avantajları -->
+    <section id="feature" class="section-p1">
+        <div class="fe-box">
+            <img src="img/f1.png" alt="free-shipping">
+            <h6>Ücretsiz kargo</h6>
+
+        </div>
+        <div class="fe-box">
+            <img src="img/f2.png" alt="online-order">
+            <h6>Online Sipariş</h6>
+
+        </div>
+        <div class="fe-box">
+            <img src="img/f3.png" alt="save-money">
+            <h6>Para Tasarrufu</h6>
+
+        </div>
+        <div class="fe-box">
+            <img src="img/f4.png" alt="promotions">
+            <h6>Promosyonlar</h6>
+
+        </div>
+        <div class="fe-box">
+            <img src="img/f5.png" alt="happy-sell">
+            <h6>Kapıda Ödeme</h6>
+
+        </div>
+        <div class="fe-box">
+            <img src="img/f6.png" alt="Support">
+            <h6>7/24 Destek</h6>
+
+        </div>
+    </section>
+
+    <!-- Öne çıkan ürünler bölümü -->
+    <section id="product1" class="section-p1">
+        <h2>Öne Çıkan Ürünler</h2>
+        <p>Bahar Koleksiyonu Yeni Modern Tasarım</p>
+        <div class="pro-container">
+            <!-- Her bir ürün için div -->
+            <div class="pro">
+                <img src="img/products/f1.jpg" alt="t-short">
+                <div class="des">
+                    <span>zara</span>
+                    <h5>İnce Çizgili Dokulu Blazer</h5>
+                    <!-- Ürün yıldız değerlendirmesi -->
+                    <div class="star">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h4>₺618.19</h4>
+                </div>
+                <a href="#"><i class="fa fa-shopping-cart" id="cart"></i></a>
+
+            </div>
+            <div class="pro">
+                <img src="img/products/f2.jpg" alt="t-short">
+                <div class="des">
+                    <span>zara</span>
+                    <h5>Skinny Kumaş Pantolon</h5>
+                    <div class="star">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h4>₺954.50</h4>
+                </div>
+                <a href="#"><i class="fa fa-shopping-cart" id="cart"></i></a>
+
+            </div>
+            <div class="pro">
+                <img src="img/products/f3.jpg" alt="t-short">
+                <div class="des">
+                    <span>zara</span>
+                    <h5>Asimetrik Kesimli Yün Kazak</h5>
+                    <div class="star">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h4>₺256.45</h4>
+                </div>
+                <a href="#"><i class="fa fa-shopping-cart" id="cart"></i></a>
+
+            </div>
+            <div class="pro">
+                <img src="img/products/f4.jpg" alt="t-short">
+                <div class="des">
+                    <span>zara</span>
+                    <h5>Pembe Dokuma Yün Kazak</h5>
+                    <div class="star">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h4>₺496.26</h4>
+                </div>
+                <a href="#"><i class="fa fa-shopping-cart" id="cart"></i></a>
+
+            </div>
+            <div class="pro">
+                <img src="img/products/f5.jpg" alt="t-short">
+                <div class="des">
+                    <span>zara</span>
+                    <h5>Vizon Pamuklu Kazak</h5>
+                    <div class="star">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h4>₺625.53</h4>
+                </div>
+                <a href="#"><i class="fa fa-shopping-cart" id="cart"></i></a>
+
+            </div>
+            <div class="pro">
+                <img src="img/products/f6.jpg" alt="t-short">
+                <div class="des">
+                    <span>zara</span>
+                    <h5>Yüksek Bel Bol Pantolon</h5>
+                    <div class="star">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h4>₺853.86</h4>
+                </div>
+                <a href="#"><i class="fa fa-shopping-cart" id="cart"></i></a>
+
+            </div>
+            <div class="pro">
+                <img src="img/products/f7.jpg" alt="t-short">
+                <div class="des">
+                    <span>zara</span>
+                    <h5>Uzun Kollu Bluz</h5>
+                    <div class="star">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h4>₺763.43</h4>
+                </div>
+                <a href="#"><i class="fa fa-shopping-cart" id="cart"></i></a>
+
+            </div>
+            <div class="pro">
+                <img src="img/products/f8.jpg" alt="t-short">
+                <div class="des">
+                    <span>zara</span>
+                    <h5>Uzun Kollu Midi Elbise</h5>
+                    <div class="star">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h4>₺345.66</h4>
+                </div>
+                <a href="#"><i class="fa fa-shopping-cart" id="cart"></i></a>
+
+            </div>
+        </div>
+
+    </section>
+
+    <!-- Banner bölümü -->
+    <section id="banner" class="section-m1">
+        <h4>Onarım Hizmetleri</h4>
+        <h2>Tüm Kıyafetlerde <span>70%' e varan</span> İndirim</h2>
+
+        <a href="shop.html">
+            <button class="normal">Daha Fazlasını Keşfedin</button>
+        </a>
+    </section>
+
+    <!-- Yeni gelen ürünler -->
+    <section id="product1" class="section-p1">
+        <h2>Yeni Gelenler</h2>
+        <p>Bahar Koleksiyonu Yeni Modern Tasarım</p>
+        <div class="pro-container">
+            <div class="pro">
+                <img src="img/products/n1.jpg" alt="t-short">
+                <div class="des">
+                    <span>zara</span>
+                    <h5>Uzun Kollu Şifon Gömlek</h5>
+                    <div class="star">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h4>₺253.85</h4>
+                </div>
+                <a href="#"><i class="fa fa-shopping-cart" id="cart"></i></a>
+
+            </div>
+            <div class="pro">
+                <img src="img/products/n2.jpg" alt="t-short">
+                <div class="des">
+                    <span>zara</span>
+                    <h5>Dökümlü Pantolon</h5>
+                    <div class="star">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h4>₺823.45</h4>
+                </div>
+                <a href="#"><i class="fa fa-shopping-cart" id="cart"></i></a>
+
+            </div>
+            <div class="pro">
+                <img src="img/products/n3.jpg" alt="t-short">
+                <div class="des">
+                    <span>zara</span>
+                    <h5>Deri Ceket</h5>
+                    <div class="star">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h4>₺753.90</h4>
+                </div>
+                <a href="#"><i class="fa fa-shopping-cart" id="cart"></i></a>
+
+            </div>
+            <div class="pro">
+                <img src="img/products/n4.jpg" alt="t-short">
+                <div class="des">
+                    <span>zara</span>
+                    <h5>Cep Detaylı Etek</h5>
+                    <div class="star">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h4>₺479.40</h4>
+                </div>
+                <a href="#"><i class="fa fa-shopping-cart" id="cart"></i></a>
+
+            </div>
+            <div class="pro">
+                <img src="img/products/n5.jpg" alt="t-short">
+                <div class="des">
+                    <span>zara</span>
+                    <h5>Atkı Detaylı Parka</h5>
+                    <div class="star">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h4>₺374.96</h4>
+                </div>
+                <a href="#"><i class="fa fa-shopping-cart" id="cart"></i></a>
+
+            </div>
+            <div class="pro">
+                <img src="img/products/n6.jpg" alt="t-short">
+                <div class="des">
+                    <span>zara</span>
+                    <h5>Büzgü Detaylı Midi Etek</h5>
+                    <div class="star">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h4>₺324.60</h4>
+                </div>
+                <a href="#"><i class="fa fa-shopping-cart" id="cart"></i></a>
+
+            </div>
+            <div class="pro">
+                <img src="img/products/n7.jpg" alt="t-short">
+                <div class="des">
+                    <span>zara</span>
+                    <h5>Antrasit Oversize Kaban</h5>
+                    <div class="star">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h4>₺563.45</h4>
+                </div>
+                <a href="#"><i class="fa fa-shopping-cart" id="cart"></i></a>
+
+            </div>
+            <div class="pro">
+                <img src="img/products/n8.jpg" alt="t-short">
+                <div class="des">
+                    <span>zara</span>
+                    <h5>Tüy Detaylı Ceket</h5>
+                    <div class="star">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h4>₺753.96</h4>
+                </div>
+                <a href="#"><i class="fa fa-shopping-cart" id="cart"></i></a>
+
+            </div>
+        </div>
+
+    </section>
+
+    <!-- Küçük bannerlar -->
+    <section id="sm-banner" class="section-p1">
+        <div class="banner-box">
+            <h4>çılgın indirimler</h4>
+            <h2>1 alana 1 bedava</h2>
+            <span>En iyi klasik elbiseler Cara'da satışta</span>
+            <button class="white">Daha Fazla</button>
+        </div>
+        <div class="banner-box banner-box2">
+            <h4>sonbahar/yaz</h4>
+            <h2>gelecek sezon</h2>
+            <span>En iyi klasik elbiseler Cara'da satışta</span>
+            <button class="white">Koleksiyon</button>
+        </div>
+
+    </section>
+
+    <!-- Banner3: Özel koleksiyonlar -->
+    <section id="banner3">
+        <div class="banner-box ">
+            <h2>SEZON İNDİRİMİ</h2>
+            <h3>Kış Koleksiyonu -%50 İNDİRİM</h3>
+        </div>
+        <div class="banner-box banner-box2">
+            <h2>YENİ AYAKKABI KOLEKSİYONU</h2>
+            <h3>Sonbahar / Yaz 2025</h3>
+        </div>
+        <div class="banner-box banner-box3">
+            <h2>ÜST GİYİM</h2>
+            <h3>Yeni Trendler</h3>
+        </div>
+
+    </section>
+
+    <!-- Newsletter abonelik alanı -->
+      <section id="newsletter" class="section-p1 section-m1">
+        <div class="newsText">
+            <h4>Haber Bültenimize Kaydolun.</h4>
+            <p>En son mağazamız ve özel tekliflerimiz hakkında <span>e-posta güncellemeleri alın.</span></p>
+
+        </div>
+        <div id="form">
+            <input type="text" placeholder="Email">
+            <button class="normal">Üye Ol</button>
+        </div>
+
+    </section>
+
+
+    <!-- Footer alanı -->
+    <footer class="section-p1">
+        <div class="col">
+            <img class="logo" src="img/logo.png" alt="logo">
+            <h4>İletişim</h4>
+            <p><strong>Adres: </strong>Büyükdere Caddesi, 32. Sokak, No: 62, Beşiktaş/İstanbul</p>
+            <p><strong>Telefon: </strong>+90 555 555 55 55 /(+90)25963147 </p>
+            <p><strong>Saatler: </strong>10:00 - 18:00, Pzt - Cmt</p>
+            <div class="follow">
+                <h4>Bizi Takip Et</h4>
+                <div class="icon">
+                    <!-- Sosyal medya ikonları -->
+                    <i class="fab fa-facebook-f"></i>
+                    <i class="fab fa-twitter"></i>
+                    <i class="fab fa-instagram"></i>
+                    <i class="fab fa-pinterest-p"></i>
+                    <i class="fab fa-youtube"></i>
+
+                </div>
+            </div>
+        </div>
+        <div class="col">
+            <h4>Hakkında</h4>
+            <a href="#">Hakkımızda</a>
+            <a href="#">Teslimat Bilgileri</a>
+            <a href="#">Gizlilik Politikası</a>
+            <a href="#">Şartlar ve Koşullar</a>
+            <a href="#">Bize Ulaşın</a>
+        </div>
+        <div class="col">
+            <h4>Hesabım</h4>
+            <a href="#">Giriş Yap</a>
+            <a href="#">Sepeti Görüntüle</a>
+            <a href="#">İstek Listem</a>
+            <a href="#">Siparişimi Takip Et</a>
+            <a href="#">Yardım</a>
+        </div>
+        <div class="col install">
+            <h4>App'i İndir</h4>
+            <p>App Store ya da Google Play</p>
+            <div class="row">
+                <img src="img/app.jpg" alt="app">
+                <img src="img/play.jpg" alt="play">
+            </div>
+            <p>Güvenli Ödeme</p>
+            <img src="img/pay.png" alt="pay">
+        </div>
+        <div class="copyright">
+            <p>Eslem Berra Özel tarafından 2025 Oluşturulmuştur.</p>
+        </div>
+
+    </footer>
+    <script src="script.js"></script>
+
+
+</body>
+
+</html>
